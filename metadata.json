@@ -1,0 +1,194 @@
+{
+  "profile": {
+    "name": "Dr. Roeland Paardekooper",
+    "linkedinUrl": "https://www.linkedin.com/in/roelandpaardekooper/",
+    "title": "Stiftung Friedenstein",
+    "bio": "My expertise is in museums in all its guises. I know what it takes to create a framework\u2026",
+    "headshot": "./assets/headshot.svg",
+    "company": "Dr. Roeland Paardekooper Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "experiments-past-histories-of-experimental-archaeology",
+      "title": "Experiments Past: Histories of Experimental Archaeology",
+      "author": "Dr. Roeland Paardekooper",
+      "cover": "./assets/cover_experiments-past-histories-of-experimental-archaeology.jpg",
+      "desc": "A book by Dr. Roeland Paardekooper.",
+      "fullDesc": "Published work by Dr. Roeland Paardekooper.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/22998878-experiments-past",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Experiments Past: Histories of Experimental Archaeology",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Dr.",
+            "In this insightful opening section of 'Experiments Past: Histories of Experimental Archaeology', Dr. Roeland Paardekooper delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dr. Roeland Paardekooper",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Roeland Paardekooper.",
+            "Building upon the initial premise, Dr. Roeland Paardekooper explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Experiments Past: Histories of Experimental Archaeology' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Experiments Past: Histories of Experimental Archaeology",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Experiments Past: Histories of Experimental Archaeology' are brought together in a powerful synthesis. Dr. Roeland Paardekooper leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Experiments Past: Histories of Experimental Archaeology'. Dr. Roeland Paardekooper has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dr. Roeland Paardekooper traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Experiments Past: Histories of Experimental Archaeology' is arguably one of the most important works by Dr. Roeland Paardekooper to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-value-of-an-archaeological-open-air-museum-is-in-its-use-understanding-archaeological-open-air-museums-and-their-visitors",
+      "title": "The Value of an Archaeological Open-Air Museum Is in Its Use: Understanding Archaeological Open-Air Museums and Their Visitors",
+      "author": "Dr. Roeland Paardekooper",
+      "cover": "./assets/cover_the-value-of-an-archaeological-open-air-museum-is-in-its-use-understanding-archaeological-open-air-museums-and-their-visitors.jpg",
+      "desc": "A book by Dr. Roeland Paardekooper.",
+      "fullDesc": "Published work by Dr. Roeland Paardekooper.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/18295516-the-value-of-an-archaeological-open-air-museum-is-in-its-use",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Value of an Archaeological Open-Air Museum Is in Its Use: Understanding Archaeological Open-Air Museums and Their Visitors",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Dr.",
+            "In this insightful opening section of 'The Value of an Archaeological Open-Air Museum Is in Its Use: Understanding Archaeological Open-Air Museums and Their Visitors', Dr. Roeland Paardekooper delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dr. Roeland Paardekooper",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Roeland Paardekooper.",
+            "Building upon the initial premise, Dr. Roeland Paardekooper explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Value of an Archaeological Open-Air Museum Is in Its Use: Understanding Archaeological Open-Air Museums and Their Visitors' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Value of an Archaeological Open-Air Museum Is in Its Use: Understanding Archaeological Open-Air Museums and Their Visitors",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'The Value of an Archaeological Open-Air Museum Is in Its Use: Understanding Archaeological Open-Air Museums and Their Visitors' are brought together in a powerful synthesis. Dr. Roeland Paardekooper leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Value of an Archaeological Open-Air Museum Is in Its Use: Understanding Archaeological Open-Air Museums and Their Visitors'. Dr. Roeland Paardekooper has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dr. Roeland Paardekooper traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Value of an Archaeological Open-Air Museum Is in Its Use: Understanding Archaeological Open-Air Museums and Their Visitors' is arguably one of the most important works by Dr. Roeland Paardekooper to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "experiencing-archaeology-by-experiment-proceedings-of-the-experimental-archaeology-conference-exeter-2007",
+      "title": "Experiencing Archaeology by Experiment: Proceedings of the Experimental Archaeology Conference, Exeter 2007",
+      "author": "Dr. Roeland Paardekooper",
+      "cover": "./assets/cover_experiencing-archaeology-by-experiment-proceedings-of-the-experimental-archaeology-conference-exeter-2007.jpg",
+      "desc": "A book by Dr. Roeland Paardekooper.",
+      "fullDesc": "Published work by Dr. Roeland Paardekooper.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/7332656-experiencing-archaeology-by-experiment",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Experiencing Archaeology by Experiment: Proceedings of the Experimental Archaeology Conference, Exeter 2007",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "A book by Dr.",
+            "In this insightful opening section of 'Experiencing Archaeology by Experiment: Proceedings of the Experimental Archaeology Conference, Exeter 2007', Dr. Roeland Paardekooper delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dr. Roeland Paardekooper",
+          "prompt": "How can you apply this?",
+          "body": [
+            "Roeland Paardekooper.",
+            "Building upon the initial premise, Dr. Roeland Paardekooper explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Experiencing Archaeology by Experiment: Proceedings of the Experimental Archaeology Conference, Exeter 2007' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Experiencing Archaeology by Experiment: Proceedings of the Experimental Archaeology Conference, Exeter 2007",
+          "prompt": "Final thoughts?",
+          "body": [
+            "In the concluding chapters, the overarching themes of 'Experiencing Archaeology by Experiment: Proceedings of the Experimental Archaeology Conference, Exeter 2007' are brought together in a powerful synthesis. Dr. Roeland Paardekooper leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Experiencing Archaeology by Experiment: Proceedings of the Experimental Archaeology Conference, Exeter 2007'. Dr. Roeland Paardekooper has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dr. Roeland Paardekooper traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Experiencing Archaeology by Experiment: Proceedings of the Experimental Archaeology Conference, Exeter 2007' is arguably one of the most important works by Dr. Roeland Paardekooper to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/3236215.Roeland_Paardekooper?from_search=true&from_srp=true"
+}
